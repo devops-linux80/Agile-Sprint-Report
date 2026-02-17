@@ -1,0 +1,110 @@
+
+import { SprintData } from './types';
+
+export const MOCK_SPRINTS: SprintData[] = [
+  {
+    sprintId: '1',
+    sprintName: 'Sprint 101',
+    teamName: 'Titan Team',
+    committedStories: 12,
+    completedStories: 10,
+    committedSP: 45,
+    finalCommittedSP: 50, // 45 + 8 - 3
+    completedSP: 38,
+    scopeIncreaseSP: 8,
+    scopeDecreaseSP: 3,
+    carryoverSP: 12,
+    newSP: 33,
+    averageLeadTimeDays: 14.5,
+    averageCycleTimeDays: 5.2,
+    projectWorkSP: 30,
+    nonProjectWorkSP: 8,
+    unmappedWorkSP: 2,
+    startDate: '2024-01-01',
+    endDate: '2024-01-14'
+  },
+  {
+    sprintId: '2',
+    sprintName: 'Sprint 102',
+    teamName: 'Titan Team',
+    committedStories: 14,
+    completedStories: 13,
+    committedSP: 50,
+    finalCommittedSP: 52, // 50 + 5 - 3
+    completedSP: 48,
+    scopeIncreaseSP: 5,
+    scopeDecreaseSP: 3,
+    carryoverSP: 4,
+    newSP: 46,
+    averageLeadTimeDays: 12.2,
+    averageCycleTimeDays: 4.8,
+    projectWorkSP: 40,
+    nonProjectWorkSP: 8,
+    unmappedWorkSP: 0,
+    startDate: '2024-01-15',
+    endDate: '2024-01-28'
+  },
+  {
+    sprintId: '3',
+    sprintName: 'Sprint 101',
+    teamName: 'Apollo Team',
+    committedStories: 15,
+    completedStories: 11,
+    committedSP: 55,
+    finalCommittedSP: 65, // 55 + 15 - 5
+    completedSP: 40,
+    scopeIncreaseSP: 15,
+    scopeDecreaseSP: 5,
+    carryoverSP: 25,
+    newSP: 30,
+    averageLeadTimeDays: 16.8,
+    averageCycleTimeDays: 6.5,
+    projectWorkSP: 32,
+    nonProjectWorkSP: 18,
+    unmappedWorkSP: 5,
+    startDate: '2024-01-29',
+    endDate: '2024-02-11'
+  },
+  {
+    sprintId: '4',
+    sprintName: 'Sprint 102',
+    teamName: 'Apollo Team',
+    committedStories: 13,
+    completedStories: 12,
+    committedSP: 48,
+    finalCommittedSP: 46, // 48 + 2 - 4
+    completedSP: 46,
+    scopeIncreaseSP: 2,
+    scopeDecreaseSP: 4,
+    carryoverSP: 0,
+    newSP: 48,
+    averageLeadTimeDays: 11.5,
+    averageCycleTimeDays: 4.2,
+    projectWorkSP: 42,
+    nonProjectWorkSP: 4,
+    unmappedWorkSP: 0,
+    startDate: '2024-02-12',
+    endDate: '2024-02-25'
+  },
+  {
+    sprintId: '5',
+    sprintName: 'Sprint 103',
+    teamName: 'Apollo Team',
+    committedStories: 16,
+    completedStories: 15,
+    committedSP: 60,
+    finalCommittedSP: 64, // 60 + 7 - 3
+    completedSP: 58,
+    scopeIncreaseSP: 7,
+    scopeDecreaseSP: 3,
+    carryoverSP: 6,
+    newSP: 54,
+    averageLeadTimeDays: 13.1,
+    averageCycleTimeDays: 4.5,
+    projectWorkSP: 52,
+    nonProjectWorkSP: 6,
+    unmappedWorkSP: 0,
+    startDate: '2024-02-26',
+    endDate: '2024-03-10'
+  }
+];
